@@ -96,6 +96,7 @@ Currently supported lenses (more will be added as needed):
 - Leitz Elmar 35mm ƒ/3.5
 - Leica Summicron-M 35mm ƒ/2 (6 Elements)
 - Leica Summicron-M 35mm ƒ/2 (7 Elements)
+- Leica Summicron-C 40mm ƒ/2
 - Voigtländer Nokton Classic 40mm ƒ/1.4
 - Voigtländer COLOR-SKOPAR 35mm F3.5 Aspherical
 - Leica Summilux-M 1:1.4/50 ASPH. (50mm f/1.4)
@@ -199,6 +200,7 @@ chmod +x LensName.command
 - Leitz Elmar 35mm ƒ/3.5
 - Leica Summicron-M 35mm ƒ/2 (6 Elements)
 - Leica Summicron-M 35mm ƒ/2 (7 Elements)
+- Leica Summicron-C 40mm ƒ/2
 - Voigtländer Nokton Classic 40mm ƒ/1.4
 - Voigtländer COLOR-SKOPAR 35mm F3.5 Aspherical
 - Leica Summilux-M 1:1.4/50 ASPH. (50mm f/1.4)
